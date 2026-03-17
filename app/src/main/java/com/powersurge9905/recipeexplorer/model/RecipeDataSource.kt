@@ -1,5 +1,6 @@
 package com.powersurge9905.recipeexplorer.model
 
+// Data for recipes
 object RecipeDataSource {
     val recipes = listOf(
         Recipe(
